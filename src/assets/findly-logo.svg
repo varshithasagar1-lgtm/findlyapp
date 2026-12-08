@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="findlyMaroonGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#701C35" />
+      <stop offset="100%" stop-color="#501226" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#findlyMaroonGrad)" />
+  <path d="M29 18C22.9249 18 18 22.9249 18 29C18 35.0751 22.9249 40 29 40C31.7614 40 34.2836 38.9825 36.2155 37.3016L43.4571 44.5432C44.2381 45.3242 45.5045 45.3242 46.2855 44.5432C47.0666 43.7621 47.0666 42.4958 46.2855 41.7147L39.0439 34.4731C40.2768 32.9129 41 30.9412 41 28.8C41 22.8353 35.6274 18 29 18Z" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" />
+  <circle cx="29" cy="29" r="4.5" fill="#F5C542" />
+  <path d="M46 15L47.2 18.2L50.4 19.4L47.2 20.6L46 23.8L44.8 20.6L41.6 19.4L44.8 18.2L46 15Z" fill="#F5C542" />
+</svg>
